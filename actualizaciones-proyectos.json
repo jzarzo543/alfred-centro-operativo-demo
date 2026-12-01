@@ -1,11 +1,59 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-11-17T12:24:00Z",
+  "updated_at": "2026-12-01",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "arlo-mobile-20261201",
+      "date": "2026-12-01",
+      "type": "milestone",
+      "title": "ARLO CONTROL CENTER v0.5 Mobile experimental",
+      "status": "blocked",
+      "summary": "18:45 CET: diagnóstico de red y motor web completado. Servidor móvil desarrollado; acceso denegado observado, imagen en iPhone sin validar. Actualización del lanzador propuesta, no confirmada."
+    },
+    {
+      "id": "arlo-v041-20261201",
+      "date": "2026-12-01",
+      "type": "release",
+      "title": "ARLO CONTROL CENTER v0.4.1 consolidado",
+      "status": "completed",
+      "summary": "18:38:51 CET: estructura de almacenamiento externo creada. 18:40:48: MP4 de 1.406.737 bytes confirmado en disco externo de 750 GB. 18:43:03: lanzador actualizado. 18:44:08: commit local d35a0b6, etiqueta v0.4.1. Capturas externas e integridad del MP4 pendientes."
+    },
+    {
+      "id": "arlo-video-20261201",
+      "date": "2026-12-01",
+      "type": "milestone",
+      "title": "Primera imagen y aplicación de escritorio Arlo",
+      "status": "completed",
+      "summary": "Primera imagen RTSPS mediante servicio Arlo; interfaz gráfica, capturas, credenciales Windows y grabación MP4 desarrolladas. Git local: v0.2 6d5cbe0, v0.3.1 7831095, v0.3.2 2b26f0c. No implica independencia de la nube."
+    },
+    {
+      "id": "arlo-lab-20261130",
+      "date": "2026-11-30",
+      "type": "milestone",
+      "title": "Inicio del laboratorio de cámaras Arlo",
+      "status": "completed",
+      "summary": "Equipo reutilizado como laboratorio aislado. Enumeración BLE de cuatro servicios y 28 características, lecturas sin escrituras GATT; configuración oficial Wi-Fi y vídeo básico comprobado. Acceso directo local sin nube no demostrado."
+    },
+    {
+      "id": "alfred-admin-20261121",
+      "date": "2026-11-21",
+      "type": "decision",
+      "title": "Alfred orientado a administración de sistemas",
+      "status": "planned",
+      "summary": "Prioridad: supervisión, alertas y recuperación controlada. Voz y asistente personal quedan como ampliación futura. Centro Operativo v9 publicado según informe comunicado; no se ha verificado aquí el despliegue."
+    },
+    {
+      "id": "alfred-backups-20261122",
+      "date": "2026-11-22",
+      "type": "milestone",
+      "title": "Supervisión de respaldos: fase 2 pendiente",
+      "status": "blocked",
+      "summary": "Fase 1 comunicada el 21/11: 61 pruebas, restauración aislada y seis históricos conservados. Fase 2 preparada el 22/11, despliegue detenido por integración de avisos; coherencia global aún no garantizada."
+    },
     {
       "id": "infra-red-gigabit-20261117",
       "date": "2026-11-17",
@@ -113,6 +161,34 @@
       "status": "pending",
       "due_date": null,
       "summary": "Comprobar primero si iperf3 está instalado; medir solo con autorización, sin instalaciones automáticas. Después evaluar los tres PLC devolo dLAN 500 duo sin alterar rutas ni servicios de producción."
+    },
+    {
+      "id": "arlo-mobile-validacion",
+      "title": "Validar vídeo en iPhone y acceso protegido",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Resolver acceso denegado, verificar imagen, añadir QR y HTTPS antes de acceso remoto; no abrir puertos del router."
+    },
+    {
+      "id": "arlo-storage-validacion",
+      "title": "Validar almacenamiento externo Arlo",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Captura JPG, integridad MP4, identidad persistente del disco, grabación prolongada y recuperación ante fallos."
+    },
+    {
+      "id": "arlo-mobile-git",
+      "title": "Consolidar v0.5 tras validación",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Confirmar lanzador y commit local; mantener v0.4.1 como reversión."
+    },
+    {
+      "id": "alfred-backup-fase2",
+      "title": "Retomar supervisión de respaldos",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Resolver integración de avisos antes de desplegar; conservar producción y evidencias."
     }
   ],
   "policy": {
