@@ -1,11 +1,59 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "arlo-mobile-v062-20261202",
+      "date": "2026-12-02",
+      "type": "milestone",
+      "title": "ARLO MOBILE: primera imagen en iPhone",
+      "status": "completed",
+      "summary": "19:07–19:16 CET: diagnóstico de red, puertos y proxy HTTPS; puerto dedicado sin interferir con Whisper. 19:21:44: copia de 21 archivos verificada SHA256 y servidor de prueba detenido. 19:23:03: módulo independiente compilado. 19:34–19:36: autenticación y HTTP 200 local y HTTPS verificados. 19:45: captura del iPhone muestra imagen y estado EN DIRECTO. Error 404 anterior de causa no determinada; datos móviles, estabilidad y cierre pendientes. Sin apertura de puertos del router comunicada."
+    },
+    {
+      "id": "arlo-v06-20261202",
+      "date": "2026-12-02",
+      "type": "release",
+      "title": "ARLO V0.6 Modern Edition DEV",
+      "status": "completed",
+      "summary": "18:08:47 CET: entorno DEV aislado y dependencias comprobadas. Codex comunica 21 pruebas automáticas aprobadas, cámara real, JPG, MP4 de 29 segundos, giro, pantalla completa, reconexión y cierre; informe no auditado aquí. Captura de interfaz con vídeo aportada. V0.4.1 conservada. Audio, batería, carga, instalación limpia, Ubuntu y liberación remota del flujo pendientes."
+    },
+    {
+      "id": "arlo-portable-20261202",
+      "date": "2026-12-02",
+      "type": "milestone",
+      "title": "Traslado Fujitsu a MINISFORUM",
+      "status": "completed",
+      "summary": "17:37:30 CET: paquete portable de 314122 bytes generado. 17:48:34: hash coincidente en destino. FFmpeg instalado; fallo de codificación de instalación PyArlo corregido con PYTHONUTF8=1 a las 17:56:10. Usuario confirma vídeo tras introducir 2FA en consola. Acceso directo solicitado; confirmación específica pendiente."
+    },
+    {
+      "id": "minisforum-audit-20261202",
+      "date": "2026-12-02",
+      "type": "milestone",
+      "title": "Auditoría MINISFORUM comunicada",
+      "status": "completed",
+      "summary": "Codex comunica 40 afirmaciones contrastadas y 57 archivos verificados; Alfred, Ollama y voz responden. BACKUP_OK no acreditado; revisar escucha Ollama/RDP, arranque dependiente de sesión, cifrado, Secure Boot y límite WSL. Sin cambios de configuración ni intervención VOSS según informe comunicado. Informe original no inspeccionado aquí."
+    },
+    {
+      "id": "voss-priority-20261202",
+      "date": "2026-12-02",
+      "type": "decision",
+      "title": "VOSS mantiene prioridad crítica",
+      "status": "planned",
+      "summary": "Retomar diagnóstico y recuperación el 03/12 antes de nuevas ampliaciones. BACKUP_PARTIAL permanece; no declarar recuperación completa. Sin intervención VOSS en esta jornada según información disponible."
+    },
+    {
+      "id": "arlo-headless-20261202",
+      "date": "2026-12-02",
+      "type": "decision",
+      "title": "Propuesta de motor ARLO independiente",
+      "status": "planned",
+      "summary": "Separar motor y GUI para acceso móvil bajo demanda, arranque automático y supervisión Alfred. Actualmente requiere aplicación abierta, equipo encendido y proxy activo. Renovación de sesión y 2FA pendientes; no implementado."
+    },
     {
       "id": "arlo-mobile-20261201",
       "date": "2026-12-01",
@@ -167,7 +215,7 @@
       "title": "Validar vídeo en iPhone y acceso protegido",
       "status": "pending",
       "due_date": null,
-      "summary": "Resolver acceso denegado, verificar imagen, añadir QR y HTTPS antes de acceso remoto; no abrir puertos del router."
+      "summary": "Primera imagen iPhone y HTTPS autenticado conseguidos el 02/12; falta prueba con datos móviles, cierre, estabilidad, seguridad y consumo. QR opcional."
     },
     {
       "id": "arlo-storage-validacion",
@@ -181,7 +229,7 @@
       "title": "Consolidar v0.5 tras validación",
       "status": "pending",
       "due_date": null,
-      "summary": "Confirmar lanzador y commit local; mantener v0.4.1 como reversión."
+      "summary": "Consolidar V0.6 DEV y módulo móvil tras validación; conservar v0.4.1 y v0.5 históricos. Excluir secretos y multimedia privada."
     },
     {
       "id": "alfred-backup-fase2",
@@ -189,6 +237,34 @@
       "status": "pending",
       "due_date": null,
       "summary": "Resolver integración de avisos antes de desplegar; conservar producción y evidencias."
+    },
+    {
+      "id": "voss-rescate-20261203",
+      "title": "VOSS: diagnóstico y recuperación prioritaria",
+      "status": "pending",
+      "due_date": "2026-12-03",
+      "summary": "Prioridad crítica; verificar copias, hardware y procedimiento antes de intervenir."
+    },
+    {
+      "id": "arlo-audio-bateria",
+      "title": "ARLO: audio, batería y carga",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Verificar pistas reales y atributos, sincronía, consumo y estados; corregir estado contradictorio de GUI."
+    },
+    {
+      "id": "arlo-headless-service",
+      "title": "Diseñar motor ARLO en segundo plano",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Acceso bajo demanda, cierre del flujo, sesión/2FA, arranque y supervisión Alfred; sin despliegue autorizado todavía."
+    },
+    {
+      "id": "arlo-qc-separado",
+      "title": "Estudio QC Arlo multiplataforma — separado de CASA",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Solo diseño; proyecto TRABAJO independiente, pruebas con autorización. Validar alta/baja, vídeo, LED, sirena, zoom, batería y carga; Ubuntu pendiente."
     }
   ],
   "policy": {
