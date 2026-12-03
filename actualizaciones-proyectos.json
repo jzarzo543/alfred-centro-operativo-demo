@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "arlo-v061-20261203",
+      "date": "2026-12-03",
+      "type": "release",
+      "title": "ARLO V0.6.1 DEV: sesión persistente y audio",
+      "status": "completed",
+      "summary": "18:30 CET: Codex comunica instalación y acceso directo actualizado, ocho reaperturas reales sin nuevo código, audio directo y MP4 con audio, 29 pruebas automáticas aprobadas, batería y cargador comprobados. Estado eléctrico de carga no disponible. Copia verificada y V0.4.1 intacta según entrega. Pendientes: caducidad token, grabación prolongada, iPhone, Ubuntu; portable requiere Python 3.12 y FFmpeg/FFprobe. Informes originales no auditados aquí."
+    },
+    {
+      "id": "arlo-launcher-20261203",
+      "date": "2026-12-03",
+      "type": "milestone",
+      "title": "Incidencia de arranque ARLO corregida",
+      "status": "completed",
+      "summary": "17:54–18:00 CET: FFmpeg instalado pero no localizado en PATH de PowerShell; dos procesos corresponden a una instancia protegida por mutex. Vídeo recuperado con PATH temporal. 18:00:57: lanzador VBS corregido con copia previa y PATH de proceso, UTF8. Usuario confirma vídeo desde escritorio. Persistencia tras reinicio Windows pendiente; causa original probable, no aislada experimentalmente."
+    },
     {
       "id": "arlo-mobile-v062-20261202",
       "date": "2026-12-02",
@@ -248,9 +264,9 @@
     {
       "id": "arlo-audio-bateria",
       "title": "ARLO: audio, batería y carga",
-      "status": "pending",
+      "status": "completed",
       "due_date": null,
-      "summary": "Verificar pistas reales y atributos, sincronía, consumo y estados; corregir estado contradictorio de GUI."
+      "summary": "Entrega Codex 03/12 18:30: audio directo y MP4 con audio, batería y cargador comprobados; estado eléctrico de carga no disponible. Grabación prolongada pendiente."
     },
     {
       "id": "arlo-headless-service",
@@ -265,6 +281,34 @@
       "status": "pending",
       "due_date": null,
       "summary": "Solo diseño; proyecto TRABAJO independiente, pruebas con autorización. Validar alta/baja, vídeo, LED, sirena, zoom, batería y carga; Ubuntu pendiente."
+    },
+    {
+      "id": "arlo-v061-token-expiry",
+      "title": "Validar caducidad y renovación de sesión ARLO",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Ocho reaperturas sin código comunicadas; falta caducidad real y recuperación segura."
+    },
+    {
+      "id": "arlo-v061-long-record",
+      "title": "Validar grabaciones prolongadas con audio",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Medir sincronía, recursos y cierre; verificar integridad MP4."
+    },
+    {
+      "id": "arlo-v061-reboot",
+      "title": "Validar arranque tras reinicio Windows",
+      "status": "pending",
+      "due_date": null,
+      "summary": "No reiniciar otros servicios sin autorización; comprobar lanzador y sesión cuando proceda."
+    },
+    {
+      "id": "arlo-v061-ubuntu",
+      "title": "Validar portable e instalación Ubuntu",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Entorno aislado; no intervenir VOSS producción."
     }
   ],
   "policy": {
