@@ -7,6 +7,22 @@
   "display_name": "Alfred — Centro Operativo",
   "events": [
     {
+      "id": "voss-weekend-20261203",
+      "date": "2026-12-03",
+      "type": "decision",
+      "title": "Diagnóstico VOSS aplazado al 5–6 de diciembre",
+      "status": "planned",
+      "summary": "19:16:57 CET: el usuario aplaza el diagnóstico previsto para el 03/12 al fin de semana del 05–06/12. Se mantiene la prioridad crítica y el estado BACKUP_PARTIAL. Acreditar la segunda copia independiente antes de la intervención física."
+    },
+    {
+      "id": "arlo-mobile-safari-20261203",
+      "date": "2026-12-03",
+      "type": "milestone",
+      "title": "ARLO MOBILE: vídeo en directo recuperado en Safari",
+      "status": "completed",
+      "summary": "19:11:06 CET: el usuario confirma que vuelve a ver vídeo en directo autenticado en Safari desde el iPhone tras reintentar el acceso. Quedan por validar el acceso con datos móviles, la persistencia de sesión, la estabilidad y el audio y la batería en móvil."
+    },
+    {
       "id": "arlo-v061-20261203",
       "date": "2026-12-03",
       "type": "release",
@@ -231,7 +247,7 @@
       "title": "Validar vídeo en iPhone y acceso protegido",
       "status": "pending",
       "due_date": null,
-      "summary": "Primera imagen iPhone y HTTPS autenticado conseguidos el 02/12; falta prueba con datos móviles, cierre, estabilidad, seguridad y consumo. QR opcional."
+      "summary": "Vídeo autenticado en Safari confirmado por el usuario el 03/12 a las 19:11:06 CET. Pendientes: datos móviles, persistencia de sesión y cierre, estabilidad, seguridad y consumo, audio y batería en móvil. QR opcional."
     },
     {
       "id": "arlo-storage-validacion",
@@ -258,8 +274,8 @@
       "id": "voss-rescate-20261203",
       "title": "VOSS: diagnóstico y recuperación prioritaria",
       "status": "pending",
-      "due_date": "2026-12-03",
-      "summary": "Prioridad crítica; verificar copias, hardware y procedimiento antes de intervenir."
+      "due_date": "2026-12-06",
+      "summary": "Diagnóstico previsto para el 05–06/12, con prioridad crítica y BACKUP_PARTIAL. Verificar copias, hardware y procedimiento; acreditar una segunda copia independiente antes de intervenir físicamente."
     },
     {
       "id": "arlo-audio-bateria",
