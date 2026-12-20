@@ -1,11 +1,67 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-20T18:45:25.397Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261220-cierre",
+      "date": "2026-12-20",
+      "type": "decision",
+      "title": "BATCUEVA: cierre de jornada y siguiente paso",
+      "status": "planned",
+      "summary": "Estado de cierre: BACKUP_PARTIAL. Hay una copia cifrada de Immich fuera del servidor original, pero aún no se ha probado su restauración. Próximo orden: cotejar los ocho originales ausentes (011-B) y ensayar la restauración aislada (013), sin cambiar producción. La preparación del entorno de prueba queda pendiente de ejecución."
+    },
+    {
+      "id": "batcueva-20261220-012",
+      "date": "2026-12-20",
+      "type": "milestone",
+      "title": "Misión 012: copia independiente de Immich verificada",
+      "status": "completed",
+      "summary": "19:04:20–19:08:49 CET: transferencia del archivo cifrado y su manifiesto a un segundo equipo. La salida de la transferencia documenta 13.738.396.010 bytes y SHA-256 coincidente. La integridad del archivo cifrado no acredita todavía la restauración de sus datos."
+    },
+    {
+      "id": "batcueva-20261220-011a",
+      "date": "2026-12-20",
+      "type": "milestone",
+      "title": "Misión 011-A: respaldo cifrado local de Immich",
+      "status": "completed",
+      "summary": "18:40 CET: autorizada una copia parcial con ocho ausencias documentadas. A las 18:59:02 CET Codex cerró el respaldo cifrado: 2.787 originales disponibles y base de datos con 2.795 registros, incluidos los ocho afectados. Immich volvió a responder tras 9 min 49 s. La copia y el manifiesto se comprobaron a las 19:15 CET."
+    },
+    {
+      "id": "batcueva-20261220-011b",
+      "date": "2026-12-20",
+      "type": "decision",
+      "title": "Misión 011-B: búsqueda de los ocho originales",
+      "status": "planned",
+      "summary": "18:41 CET: preparado el cotejo, sin añadir carga al VOSS. Prioridad: rescate del 30/11, copias anteriores y, en último lugar, originales del iPhone. Un hallazgo histórico de ocho archivos no acredita que sean los mismos: hay que comparar su huella. No se modificará la base de datos de producción durante la búsqueda."
+    },
+    {
+      "id": "batcueva-20261220-011",
+      "date": "2026-12-20",
+      "type": "decision",
+      "title": "Misión 011 inicial: detenida al detectar ocho ausencias",
+      "status": "blocked",
+      "summary": "En la revisión previa de Immich, Codex registró siete imágenes y un vídeo que no estaban en sus rutas esperadas. La 011 inicial no produjo un nuevo respaldo ni detuvo el servicio; se abrió la 011-A con alcance limitado. Archivo ausente en esa ubicación no equivale a pérdida definitiva."
+    },
+    {
+      "id": "batcueva-20261220-direccion",
+      "date": "2026-12-20",
+      "type": "decision",
+      "title": "Lucius asume la coordinación de BATCUEVA",
+      "status": "planned",
+      "summary": "18:26:21 CET: encargo de coordinación integral de la migración provisional VOSS → Dell, solo CASA. Orden: Immich, Control Solar, Home Assistant y Control Financiero; después acceso, funcionamiento 24/7, copias automáticas, supervisión de Alfred, validación y cierre. Sin compras ni eliminación de originales; un solo servidor escribe por servicio y no hay cambio de producción sin validar la reversión."
+    },
+    {
+      "id": "batcueva-20261220-base",
+      "date": "2026-12-20",
+      "type": "milestone",
+      "title": "Misiones 001–010: base del rescate preparada",
+      "status": "completed",
+      "summary": "Jornada del 20/12: actualización y reinicios controlados del Dell, comprobaciones de aislamiento y red privada Gigabit, auditorías de VOSS y MINISFORUM, prueba de transferencia y preparación del cifrado. Según los informes técnicos, el Dell queda preparado como candidato, no como servidor de producción; 24/7 y recuperación integral siguen pendientes."
+    },
     {
       "id": "voss-weekend-20261203",
       "date": "2026-12-03",
