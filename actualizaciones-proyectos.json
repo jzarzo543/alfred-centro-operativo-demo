@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T17:03:03.385Z",
+  "updated_at": "2026-12-26T18:44:48.419Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261226-herramientas-github",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "Alfred: investigar herramientas de código abierto",
+      "status": "planned",
+      "summary": "19:43:54 CET: acordado estudiar Restic (respaldos), Beszel (monitorización) y Node-RED (automatización) después del cierre verificado de BATCUEVA. Validar requisitos, compatibilidad, seguridad y utilidad frente a lo existente. Sin instalación ni compras."
+    },
+    {
+      "id": "batcueva-20261226-eficiencia-codex",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "BATCUEVA: optimizar consumo de Codex",
+      "status": "planned",
+      "summary": "18:06:39 CET: encargos concretos desde checkpoints, razonamiento adaptado a la criticidad, scripts para operaciones repetitivas y no repetir auditorías innecesarias. Aplicar desde la reanudación, sin reducir validación ni seguridad. No se modificaron ajustes globales."
+    },
     {
       "id": "alfred-20261226-autonomia-diagnostico",
       "date": "2026-12-26",
@@ -408,6 +424,13 @@
     }
   ],
   "tasks": [
+    {
+      "id": "alfred-20261226-investigar-herramientas",
+      "title": "Alfred · evaluar Restic, Beszel y Node-RED",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Después de BATCUEVA. Evaluación documental y piloto propuesto, priorizando recursos existentes; ninguna instalación hasta autorización."
+    },
     {
       "id": "alfred-20261226-autonomia-fase",
       "title": "Alfred · coordinador local autónomo sin voz",
