@@ -1,11 +1,51 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T21:31:41.909Z",
+  "updated_at": "2026-12-26T22:31:22.104Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261226-pausa-local",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "BATCUEVA · espera de intervención local imprescindible",
+      "status": "blocked",
+      "summary": "23:30 CET: ambos turnos completados y verificaciones conservadas. Próxima sesión: descifrado local controlado del respaldo, aprobación administrativa para laboratorio y rescate, recepción autenticada del complemento. Originales intactos; BACKUP_PARTIAL hasta restauración real."
+    },
+    {
+      "id": "batcueva-20261226-finanzas-diagnostico-preparado",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "CASA · diagnóstico financiero preparado",
+      "status": "completed",
+      "summary": "23:07:23 CET: diagnóstico de metadatos de ruta efectiva preparado y probado con casos ficticios. La base real no se abrió; ubicación aún sin demostrar y captura posterior pendiente de autorización local."
+    },
+    {
+      "id": "batcueva-20261226-013a-postgres",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "013-A · PostgreSQL adquirido y procedimiento aislado preparado",
+      "status": "completed",
+      "summary": "22:33:04 CET: archivo OCI exacto Linux AMD64 verificado por hash; segunda revisión 23:04 CET validó 21 capas, configuración y pruebas ficticias GPG. Importación y restauración efectivas pendientes; sin motores ni descifrado real."
+    },
+    {
+      "id": "batcueva-20261226-trabajo-arlo-inventarios",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Expedientes TRABAJO y Arlo inventariados por separado",
+      "status": "completed",
+      "summary": "22:36 CET: metadatos mínimos y formato de almacenamiento documentados. Copia independiente TRABAJO y clasificación de artefactos Arlo pendientes; no datos abiertos, transferencia ni intervención externa."
+    },
+    {
+      "id": "batcueva-20261226-complemento-preparado",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "CASA · complemento de respaldos preparado",
+      "status": "completed",
+      "summary": "22:35:40 CET: complemento de scripts de Control Solar preparado; 10 pruebas SQLite ficticias correctas, pruebas de alcance y reanudación. Captura real y rescate de ocho originales pendientes de intervención local; no acceso a datos protegidos."
+    },
     {
       "id": "batcueva-20261226-reanudacion-2230",
       "date": "2026-12-26",
