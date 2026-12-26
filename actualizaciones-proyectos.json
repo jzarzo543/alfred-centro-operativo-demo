@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T16:59:12.304Z",
+  "updated_at": "2026-12-26T17:03:03.385Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261226-autonomia-diagnostico",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Alfred: estado real de la autonomía",
+      "status": "completed",
+      "summary": "18:02:15–18:02:38 CET: panel local HTTP 200, servicios Alfred y Ollama activos desde hace ocho días, modelos locales 1,7B y 4B disponibles. Inicio programado dependiente de sesión interactiva. No se inició inferencia ni se cambió configuración. Prioridad futura: supervisión desatendida, memoria y ciclo de decisión/verificación, después de BATCUEVA."
+    },
     {
       "id": "alfred-20261226-autonomia",
       "date": "2026-12-26",
