@@ -1,11 +1,147 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-20T18:45:25.397Z",
+  "updated_at": "2026-12-26T16:56:47.483Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261226-cuota",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "BATCUEVA: continuidad y pausa de cuota",
+      "status": "paused",
+      "summary": "17:48 CET: cuota de ejecución agotada; restablecimiento estimado 22:23 CET. Se mantienen los archivos y checkpoints de los tres equipos. Reanudar desde el último punto acreditado, sin compras, repetir transferencias ni iniciar operaciones críticas a medias."
+    },
+    {
+      "id": "batcueva-20261226-arlo",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "ARLO: preservación de proyectos y pruebas",
+      "status": "planned",
+      "summary": "17:36 CET: incluido por decisión del propietario. Identificadas versiones anteriores del software; se prepara inventario y copia independiente por categoría. El laboratorio local aún debe localizarse completamente. Sin cambios de cámara, firmware ni servicios externos."
+    },
+    {
+      "id": "batcueva-20261226-trabajo",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "TRABAJO: expediente independiente de migración local",
+      "status": "planned",
+      "summary": "17:35 CET: se autoriza incorporar los servicios locales de esta categoría, de forma separada de CASA. A las 17:45 CET consta confirmación del inventario acotado. Copia y restauración aislada pendientes; los sistemas de terceros quedan excluidos. Los datos y evidencias privadas no se publican en este registro."
+    },
+    {
+      "id": "batcueva-20261226-imagenes",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Misión 013-A: compatibilidad de imágenes comprobada",
+      "status": "completed",
+      "summary": "17:35:53–17:38 CET: cuatro referencias exactas de imágenes comprobadas con sus registros oficiales Linux AMD64. PostgreSQL 14.19, VectorChord 0.4.3/pgvector 0.8.1, Immich Server y Machine Learning 3.2.4, Valkey 9.1.1. Todavía no se han descargado capas, iniciado el motor ni restaurado datos."
+    },
+    {
+      "id": "batcueva-20261226-r2",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Misión 013-A: copia cifrada consolidada en el Dell",
+      "status": "completed",
+      "summary": "17:41:48 CET: tamaño 13.738.396.010 bytes y SHA-256 coincidente. Copia publicada de forma atómica en almacenamiento privado, preservando la copia independiente y la recepción original. El acceso temporal de transferencia se cerró. No equivale a descifrado ni a restauración; BACKUP_PARTIAL."
+    },
+    {
+      "id": "batcueva-20261226-r1",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Misión 013-A: control de seguridad de recepción",
+      "status": "completed",
+      "summary": "17:38:17–17:38:31 CET: la verificación detectó permisos demasiado amplios en un directorio intermedio y detuvo la consolidación antes de modificarlo. SHA-256 de entrada coincidente. Se preparó un destino nuevo privado, sin relajar permisos históricos ni repetir la transferencia; revisión R2 verificada a las 17:41:48."
+    },
+    {
+      "id": "batcueva-20261226-minis-destino",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "CASA: custodia privada del complemento preparada",
+      "status": "completed",
+      "summary": "17:36:43 CET: nuevo almacenamiento privado de recepción creado con permisos verificados, sin alterar los respaldos históricos. Preparado lanzador de recepción con bloqueo exclusivo, manifiesto y publicación atómica. Autenticación local aún pendiente; no se ha trasladado el complemento cifrado."
+    },
+    {
+      "id": "batcueva-20261226-transferencia",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Misión 013-A: transferencia real de Immich al Dell",
+      "status": "completed",
+      "summary": "17:28:25–17:31:18 CET: autenticación verificada y transferencia de copia cifrada y manifiesto por red privada, 13.738.396.010 bytes en 2 min 54 s; salida 0. No se sobrescribió la copia independiente. Verificación de destino posterior completada en R2."
+    },
+    {
+      "id": "batcueva-20261226-dell",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "Dell: OpenSSH y Docker instalados de forma restringida",
+      "status": "completed",
+      "summary": "17:23 CET: confirmación local de la intervención; 17:26:59 CET: servicio de recepción privado operativo. Instalados OpenSSH, Docker y Compose; acceso restringido a la red privada con clave verificada, sin acceso root remoto y con protecciones activas. Motor Docker permanece detenido hasta preparar laboratorio. Sin cambios en producción."
+    },
+    {
+      "id": "batcueva-20261226-reanudacion",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "BATCUEVA: reanudación de la migración",
+      "status": "planned",
+      "summary": "17:22 CET: reanudación autorizada. Se separan la restauración de la copia independiente 011-A del complemento posterior y la recuperación de originales ausentes. Prioridad: prueba real de restauración aislada antes de sustituir servicios."
+    },
+    {
+      "id": "batcueva-20261225-aclaracion",
+      "date": "2026-12-25",
+      "type": "milestone",
+      "title": "VOSS: aclarado el resultado de la copia semanal",
+      "status": "completed",
+      "summary": "12:16 CET: el registro del 20/12 a las 03:28:41 CET confirma copia LOCAL parcial con integridad almacenada superada y origen cambiado. Código 2 por BACKUP_PARTIAL, no un fallo de traslado a otro equipo. No se relanzó ni modificó el trabajo."
+    },
+    {
+      "id": "batcueva-20261224-salud",
+      "date": "2026-12-24",
+      "type": "milestone",
+      "title": "VOSS: comprobación en directo sin cambios",
+      "status": "completed",
+      "summary": "19:36–19:37 CET: sistema operativo y servicios CASA principales respondiendo. Sin reinicio ni cambios. Incidencias de conectividad registradas y estado parcial del respaldo conservado. La prueba no certifica la salud de los discos."
+    },
+    {
+      "id": "batcueva-20261224-cierre-noche",
+      "date": "2026-12-24",
+      "type": "milestone",
+      "title": "BATCUEVA: cierre de supervisión nocturna",
+      "status": "completed",
+      "summary": "08:00 CET: vigilancia finalizada con 92 registros locales, incluida una anotación de cierre. El recolector Dell se interrumpió a las 02:39:24 CET y se reanudó a las 05:00:59 sin duplicados. Se conservaron los avances y el saldo de créditos sin gastos; ninguna restauración ni nueva transferencia esa noche."
+    },
+    {
+      "id": "batcueva-20261224-rescate",
+      "date": "2026-12-24",
+      "type": "decision",
+      "title": "Misión 011-B: recuperación de los ocho originales",
+      "status": "blocked",
+      "summary": "00:23:41 CET: procedimiento acotado de rescate preparado, con pruebas sintéticas. Ocho candidatos históricos identificados por huellas; presentan incidencias de formato y la recuperación física no está demostrada. Pendiente lectura protegida autorizada localmente, sin modificar originales."
+    },
+    {
+      "id": "batcueva-20261223-2300",
+      "date": "2026-12-23",
+      "type": "milestone",
+      "title": "BATCUEVA: recuperación de cuota y coordinación real",
+      "status": "completed",
+      "summary": "23:37 CET: cuota de ejecución restablecida; 23:38–23:39 CET: los tres agentes recibieron y aceptaron nuevos encargos desde checkpoints verificados. El acceso de transferencia no pudo completarse por autenticación y permisos; no se duplicaron trabajos."
+    },
+    {
+      "id": "batcueva-20261223-captura",
+      "date": "2026-12-23",
+      "type": "milestone",
+      "title": "CASA: nuevos respaldos complementarios cifrados",
+      "status": "completed",
+      "summary": "19:21–19:22:52 CET: dos archivos cifrados reales, total 153.138.335 bytes, con manifiestos. Servicios comprobados sin interrupción; captura complementaria de Immich y otros servicios CASA, con dependencias protegidas aún pendientes. La copia independiente del complemento no está acreditada."
+    },
+    {
+      "id": "batcueva-20261223-direccion",
+      "date": "2026-12-23",
+      "type": "decision",
+      "title": "BATCUEVA: ejecución autónoma coordinada y protocolo de continuidad",
+      "status": "planned",
+      "summary": "18:45 CET: autorización de coordinación y ejecución autónoma. 18:53–19:02 CET: preparación restringida del Dell, persistencia de checkpoints, supervisión local por intervalos y reanudación tras cuota. Sin duplicados, compras, eliminación de originales ni sustituir producción antes de validar."
+    },
     {
       "id": "batcueva-20261220-cierre",
       "date": "2026-12-20",
@@ -256,6 +392,48 @@
     }
   ],
   "tasks": [
+    {
+      "id": "batcueva-20261226-013a-restaurar",
+      "title": "013-A · restauración aislada real de Immich",
+      "status": "pending",
+      "due_date": null,
+      "summary": "26/12 17:41:48 CET: recibido y verificado. Preparar descifrado local controlado y comprobar base, originales, álbumes, muestras foto/vídeo y ocho ausencias. BACKUP_PARTIAL hasta prueba real."
+    },
+    {
+      "id": "batcueva-20261226-complemento-custodia",
+      "title": "CASA · verificar custodia independiente del complemento",
+      "status": "pending",
+      "due_date": null,
+      "summary": "26/12 17:36 CET: recepción privada preparada. Falta autenticación local y traslado de los 153 MB, cotejo de hashes en destino."
+    },
+    {
+      "id": "batcueva-20261226-011b",
+      "title": "011-B · rescate de ocho originales",
+      "status": "pending",
+      "due_date": null,
+      "summary": "24/12 00:23 CET: procedimiento preparado y probado con datos ficticios. Falta recuperación y validación física; conservar los originales."
+    },
+    {
+      "id": "batcueva-20261226-servicios-casa",
+      "title": "014–022 · recuperar y validar servicios CASA",
+      "status": "pending",
+      "due_date": null,
+      "summary": "26/12: Solar, Home Assistant y Finanzas siguen pendientes de restauración aislada; después infraestructura web, 24/7, copias independientes, Alfred y validación final."
+    },
+    {
+      "id": "batcueva-20261226-trabajo",
+      "title": "TRABAJO · expediente separado de migración local",
+      "status": "pending",
+      "due_date": null,
+      "summary": "26/12 17:35 CET: autorización del propietario; inventario acotado aceptado. Sin datos laborales ni detalles de acceso en este registro público."
+    },
+    {
+      "id": "batcueva-20261226-arlo",
+      "title": "ARLO · preservar proyectos, código y evidencias",
+      "status": "pending",
+      "due_date": null,
+      "summary": "26/12 17:36 CET: inventario parcial; localizar laboratorio, separar categorías y verificar copia sin secretos. Sin intervenciones de cámara ni firmware."
+    },
     {
       "id": "alfred-github-token-20261215",
       "title": "Renovar o sustituir credencial de sincronización",
