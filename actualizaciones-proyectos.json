@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T16:56:47.483Z",
+  "updated_at": "2026-12-26T16:59:12.304Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261226-autonomia",
+      "date": "2026-12-26",
+      "type": "decision",
+      "title": "Alfred: autonomía y razonamiento como siguiente prioridad",
+      "status": "planned",
+      "summary": "17:58:13 CET: tras completar BATCUEVA, el propietario prioriza un coordinador local capaz de observar, recordar, planificar, interpretar incidencias, actuar dentro de permisos y verificar resultados. Voz y audio dejan de ser requisito; conservar lo desarrollado. Objetivo de desarrollo y validación futura, no despliegue actual."
+    },
     {
       "id": "batcueva-20261226-cuota",
       "date": "2026-12-26",
@@ -392,6 +400,13 @@
     }
   ],
   "tasks": [
+    {
+      "id": "alfred-20261226-autonomia-fase",
+      "title": "Alfred · coordinador local autónomo sin voz",
+      "status": "pending",
+      "due_date": null,
+      "summary": "Después de BATCUEVA. Supervisor ligero, memoria persistente, razonamiento local y control explícito de acciones; verificar arranque desatendido y resultados reales antes de producción."
+    },
     {
       "id": "batcueva-20261226-013a-restaurar",
       "title": "013-A · restauración aislada real de Immich",
