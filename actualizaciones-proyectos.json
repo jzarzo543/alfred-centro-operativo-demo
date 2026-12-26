@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T18:44:48.419Z",
+  "updated_at": "2026-12-26T21:31:41.909Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261226-reanudacion-2230",
+      "date": "2026-12-26",
+      "type": "milestone",
+      "title": "BATCUEVA: reanudación tras renovación de cuota",
+      "status": "completed",
+      "summary": "22:30 CET: cuota renovada, tres equipos conectados, dos agentes recibieron y aceptaron tareas desde los checkpoints conservados. Encargos acotados, sin repetir transferencias ni cambiar ajustes globales. Restauración aislada y custodia complementaria siguen pendientes; BACKUP_PARTIAL."
+    },
     {
       "id": "alfred-20261226-herramientas-github",
       "date": "2026-12-26",
