@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:40:48.877Z",
+  "updated_at": "2026-12-27T16:47:43.734Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-finanzas-cifrado-real",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Respaldo financiero cifrado y verificado",
+      "status": "completed",
+      "summary": "27/12 17:46:17 CET: copia consistente SQLite obtenida bajo identidad del servicio, quick_check correcto y cifrado verificado de 123.054 B. Custodia independiente y restauración aún pendientes."
+    },
+    {
+      "id": "batcueva-20261227-filtro-comp23",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Recepción del complemento detenida por protección",
+      "status": "blocked",
+      "summary": "27/12 17:41:15 y 17:45:11 CET: dos verificaciones preventivas del filtro detuvieron apertura, 0 bytes transferidos. Canal cerrado, reglas intactas. Preparado diagnóstico de solo lectura."
+    },
     {
       "id": "batcueva-20261227-lab-r2-exito-real",
       "date": "2026-12-27",
