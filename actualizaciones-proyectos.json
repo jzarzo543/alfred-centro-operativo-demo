@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T22:31:59.924Z",
+  "updated_at": "2026-12-27T23:01:36.310Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-abrir27",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Descifrado agrupado Solar/Finanzas preparado",
+      "status": "completed",
+      "summary": "27/12 23:33:28 CET: once pruebas sintéticas y seis hashes de trabajo; recepción real y clave local pendientes. Separación de tres cifrados de Solar y Finanzas; los ocho candidatos históricos permanecerán cifrados. No descifrado ni extracción ejecutados."
+    },
     {
       "id": "batcueva-20261227-imagenes-preflight",
       "date": "2026-12-27",
