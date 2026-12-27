@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T12:29:13.461Z",
+  "updated_at": "2026-12-27T13:01:44.080Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-medios-verificados",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · originales y derivados recuperados y verificados",
+      "status": "completed",
+      "summary": "13:36:23 CET: cotejo del catálogo del 20/12 resolvió siete candidatos no referenciados. Extracción real 2.787 originales, 5.651 miniaturas/previsualizaciones y 92 vídeos derivados, 8.530 archivos y 12.603.980.152 bytes con hashes verificados. Ocho ausencias exactas. Siete no referenciados y doce derivados vacíos permanecen en el TAR. Sin producción; BACKUP_PARTIAL."
+    },
+    {
+      "id": "batcueva-20261227-011b-rescate-evidencia",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "011-B · ocho candidatos históricos protegidos",
+      "status": "completed",
+      "summary": "13:31:20 CET: ocho identidades físicas cotejadas y evidencias cifradas (37.801.861 bytes) conservadas. Siete decodificaciones completas, una sin verificar; ninguna recuperación sana acreditada. No sustituir originales. Pendiente custodia independiente de candidatos."
+    },
     {
       "id": "batcueva-20261227-complemento-custodia-verificada",
       "date": "2026-12-27",
@@ -555,7 +571,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 13:22:48 CET: base SQL verificada en clon, 2.795 registros; recuperación/verificación de medios y prueba real de Immich pendientes. BACKUP_PARTIAL."
+      "summary": "27/12 13:36:23 CET: PostgreSQL y 2.787 originales verificados, 8.530 archivos en staging. Falta prueba de servicio Immich en aislamiento. BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
@@ -569,7 +585,7 @@
       "title": "011-B · rescate de ocho originales",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 12:00 CET: procedimiento y lanzador corto preparados, pruebas de preparación verificadas; ocho originales aún sin recuperar."
+      "summary": "27/12 13:31:20 CET: 8/8 candidatos cifrados e identidad comprobada; ninguno sano acreditado. Custodia externa y posibles originales alternativos pendientes."
     },
     {
       "id": "batcueva-20261226-servicios-casa",
