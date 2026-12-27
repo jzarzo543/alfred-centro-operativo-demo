@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T13:01:44.080Z",
+  "updated_at": "2026-12-27T13:31:17.665Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-imagenes-app",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · imágenes de aplicación adquiridas y verificadas",
+      "status": "completed",
+      "summary": "14:07:32 CET: Immich Server v3.2.4 y Valkey 9.1.1 Linux AMD64, 31 capas y 661.073.920 bytes OCI, digests exactos previamente fijados, archivos y hashes verificados. Descarga independiente completada. Sin arranque, aprendizaje automático ni producción."
+    },
     {
       "id": "batcueva-20261227-013a-medios-verificados",
       "date": "2026-12-27",
@@ -571,7 +579,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 13:36:23 CET: PostgreSQL y 2.787 originales verificados, 8.530 archivos en staging. Falta prueba de servicio Immich en aislamiento. BACKUP_PARTIAL."
+      "summary": "27/12 14:07:32 CET: PostgreSQL, 2.787 originales, 8.530 archivos y dos imágenes de aplicación verificadas. Falta prueba real de Immich aislado; BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
