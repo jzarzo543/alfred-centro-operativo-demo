@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T21:31:23.900Z",
+  "updated_at": "2026-12-27T22:01:56.535Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-ha-oci-bloqueo",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Home Assistant: imagen oficial no coincide con la original",
+      "status": "blocked",
+      "summary": "27/12 22:31:45 CET: el digest de configuración publicado para la arquitectura prevista no coincide con la imagen histórica. Descarga bloqueada, cero capas obtenidas. Pendiente acreditar referencia inmutable o preservar exportación original. No se sustituirá por otra versión."
+    },
     {
       "id": "batcueva-20261227-solar-ha-offline",
       "date": "2026-12-27",
