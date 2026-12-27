@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T17:03:47.793Z",
+  "updated_at": "2026-12-27T17:31:43.592Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-staging23",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Generación del 23/12 preparada en aislamiento",
+      "status": "completed",
+      "summary": "27/12 18:04:29 CET: seis archivos de recuperación, 113.606.923 bytes y 6/6 hashes verificados. Base SQLite de Home Assistant quick_check OK e histórico Solar disponible; volcado Immich CRC correcto. No restauración de estos servicios ni mezcla de generaciones. Producción sin cambios."
+    },
     {
       "id": "batcueva-20261227-comp23-descifrado",
       "date": "2026-12-27",
