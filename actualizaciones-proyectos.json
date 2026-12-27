@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T22:01:56.535Z",
+  "updated_at": "2026-12-27T22:31:59.924Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-imagenes-preflight",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Preflight de imágenes originales Solar/HA preparado",
+      "status": "completed",
+      "summary": "27/12 23:04 CET: no se acredita exportación histórica exacta. Preparación de consulta local limitada y seis pruebas sintéticas; verificación real y posible exportación posterior pendientes. No se consultó Docker ni se ejecutó elevación."
+    },
+    {
+      "id": "batcueva-20261227-fin016-preparado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Control Financiero: código y contrato parcial preparados",
+      "status": "completed",
+      "summary": "27/12 23:04 CET: dos ficheros de código verificados, contrato mínimo de 11 tablas y 58 columnas, cinco pruebas sintéticas y 10/10 hashes. Dos estructuras requieren contraste contra copia legítima. Sin acceso a datos financieros ni ejecución de aplicación."
+    },
     {
       "id": "batcueva-20261227-ha-oci-bloqueo",
       "date": "2026-12-27",
