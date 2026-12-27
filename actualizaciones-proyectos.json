@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T17:49:42.298Z",
+  "updated_at": "2026-12-27T20:04:06.324Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-emisor-lote",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Emisor agrupado de tres expedientes preparado",
+      "status": "completed",
+      "summary": "27/12 21:03 CET: preparación estática y pruebas sintéticas del envío de 36 archivos (37.965.279 bytes), con tres expedientes separados. Solo preparado; receptor, autorización local cuando corresponda y transferencia real pendientes. Sin acceso de red."
+    },
     {
       "id": "batcueva-20261227-contraste23",
       "date": "2026-12-27",
