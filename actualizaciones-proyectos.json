@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T11:31:30.828Z",
+  "updated_at": "2026-12-27T11:48:49.297Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-sql-real",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · importación PostgreSQL real; control posterior pendiente",
+      "status": "blocked",
+      "summary": "12:47:49 CET: recibo local acredita la llegada a control tras importación SQL transaccional, y parada aislada verificada. Falló control posterior (E07). Se conserva la base de ensayo para diagnóstico, sin repetir importación ni sustituir producción. BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261227-espera-local",
       "date": "2026-12-27",
@@ -531,7 +539,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 12:30 CET: volcado PostgreSQL del 20/12 identificado y procedimiento revisado; faltan comprobación local motor y restauración efectivas. BACKUP_PARTIAL."
+      "summary": "27/12 12:47:49 CET: importación SQL real y parada aislada acreditadas; control posterior falló. Validar base de ensayo existente, sin repetir; BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
