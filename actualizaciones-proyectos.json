@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:37:23.320Z",
+  "updated_at": "2026-12-27T16:40:48.877Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-lab-r2-exito-real",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Immich supera el ensayo real aislado",
+      "status": "completed",
+      "summary": "27/12 17:39:42 CET: Immich 3.2.4, PostgreSQL 14.19 y Valkey 9.1.1 en laboratorio. Ping, muestra de foto y fotograma correctos; 2.795 filas antes/después, 2.787 originales, 5.743 derivados, 8 ausencias. Fuentes verificadas y parada aislada acreditada. ML y prueba de usuario pendientes; BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261227-lab-r2",
       "date": "2026-12-27",
@@ -649,9 +657,9 @@
     {
       "id": "batcueva-20261226-013a-restaurar",
       "title": "013-A · restauración aislada real de Immich",
-      "status": "pending",
+      "status": "completed",
       "due_date": null,
-      "summary": "27/12 17:34 CET: R1 detenido por guardia de raíz antes del motor. R2 preparado 17:36, 16 pruebas sintéticas; pendiente ejecución local. BACKUP_PARTIAL."
+      "summary": "27/12 17:39:42 CET: ensayo limitado de Immich 3.2.4 ejecutado y verificado, ping y muestras correctas, catálogo 2.795 intacto, 2.787 originales y 8 ausencias. Pendiente completar ML, validación de usuario y actualización posterior; BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
