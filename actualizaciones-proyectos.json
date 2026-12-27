@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T12:23:49.404Z",
+  "updated_at": "2026-12-27T12:29:13.461Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-complemento-custodia-verificada",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "CASA · complemento en custodia independiente verificada",
+      "status": "completed",
+      "summary": "13:28:24 CET: dos respaldos cifrados del 23/12, 153.138.335 bytes, transferidos y cotejados con sus SHA-256 antes de publicación atómica en destino privado. Se conserva origen y etapa fallida anterior. Restauración del complemento pendiente."
+    },
     {
       "id": "batcueva-20261227-013a-postgres-verificado",
       "date": "2026-12-27",
@@ -552,9 +560,9 @@
     {
       "id": "batcueva-20261226-complemento-custodia",
       "title": "CASA · verificar custodia independiente del complemento",
-      "status": "pending",
+      "status": "completed",
       "due_date": null,
-      "summary": "27/12 12:00 CET: recepción privada y lanzador corto preparados; autenticación, transferencia y verificación real de los 153 MB pendientes."
+      "summary": "27/12 13:28:24 CET: recepción, tamaños/manifiestos y hashes verificados; copia independiente publicada. Restaurar en siguiente fase sin mezclar generaciones."
     },
     {
       "id": "batcueva-20261226-011b",
