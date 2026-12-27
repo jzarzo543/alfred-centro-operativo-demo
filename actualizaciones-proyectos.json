@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T21:10:52.013Z",
+  "updated_at": "2026-12-27T21:31:23.900Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-solar-ha-offline",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Datos Solar y Home Assistant validados offline",
+      "status": "completed",
+      "summary": "27/12 22:13:13 CET: 23.422 registros Solar válidos, con dos discontinuidades superiores a 24 h; SQLite HA esquema 53, siete relaciones comprobadas sin referencias huérfanas. 6/6 pruebas sintéticas y 6/6 hashes de trabajo. No acredita exactitud de medidas ni restauración de aplicaciones. Fuentes intactas."
+    },
     {
       "id": "batcueva-20261227-pg23",
       "date": "2026-12-27",
