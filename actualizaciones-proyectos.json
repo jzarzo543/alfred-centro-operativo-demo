@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T11:02:13.750Z",
+  "updated_at": "2026-12-27T11:31:30.828Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-espera-local",
+      "date": "2026-12-27",
+      "type": "decision",
+      "title": "BATCUEVA · checkpoints conservados a la espera de pasos locales",
+      "status": "blocked",
+      "summary": "12:30 CET: tres equipos conectados, sin nueva ejecución real acreditada. Restan validación local del motor, autenticación de recepción y rescate/diagnóstico. Se conserva producción y se evita repetir operaciones. Seguimiento activo pausado hasta poder avanzar."
+    },
+    {
+      "id": "batcueva-20261227-013a-sql-preparado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · restauración PostgreSQL preparada y verificación simplificada",
+      "status": "completed",
+      "summary": "12:17:51 CET: volcado identificado del respaldo del 20/12 y manifiestos correspondientes cotejados. Revisión aislada y comprobante local mínimo preparados, pruebas sintéticas e integridad 5/5 verificadas. No se ejecutó SQL ni se acreditó el motor corregido. BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261227-013a-motor-aislado",
       "date": "2026-12-27",
@@ -515,7 +531,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 12:01 CET: descifrado comprobado y primer arranque/cierre aislado realizados; identificación de imagen pendiente de prueba local. Preparación de restauración PostgreSQL; BACKUP_PARTIAL."
+      "summary": "27/12 12:30 CET: volcado PostgreSQL del 20/12 identificado y procedimiento revisado; faltan comprobación local motor y restauración efectivas. BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
