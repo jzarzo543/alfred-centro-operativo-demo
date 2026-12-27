@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:49:10.967Z",
+  "updated_at": "2026-12-27T16:58:15.396Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-comp23-dell-verificado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Complemento del 23/12 recibido y verificado",
+      "status": "completed",
+      "summary": "27/12 17:56:45 CET: cuatro archivos (153.138.576 B) transferidos en una sola sesión y publicados tras verificar tamaños y hashes. Canal cerrado, línea base de seguridad intacta. Descifrado y restauración pendientes."
+    },
     {
       "id": "batcueva-20261227-filtro-causa",
       "date": "2026-12-27",
