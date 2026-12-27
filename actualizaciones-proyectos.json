@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T20:04:06.324Z",
+  "updated_at": "2026-12-27T21:01:53.400Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-receptor-lote",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Receptor agrupado Dell preparado",
+      "status": "completed",
+      "summary": "27/12 21:38:28 CET: receptor de 36 piezas, 37.965.279 bytes en tres expedientes, 47/47 pruebas sintéticas y 9/9 hashes del paquete. Recepción real y cierre aún pendientes; no apertura de red ni elevación."
+    },
+    {
+      "id": "batcueva-20261227-contrato-servicios",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Contrato técnico de restauración Solar, Home Assistant y Finanzas",
+      "status": "completed",
+      "summary": "27/12 21:34:30 CET: dependencias, montajes, orden de restauración aislada y criterios de parada definidos; versiones históricas distinguidas de no acreditadas. Sin datos personales ni ejecución de servicios."
+    },
     {
       "id": "batcueva-20261227-emisor-lote",
       "date": "2026-12-27",
