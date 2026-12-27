@@ -1,11 +1,35 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T13:31:17.665Z",
+  "updated_at": "2026-12-27T16:01:50.664Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-lab-preparado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · ensayo integral aislado preparado",
+      "status": "completed",
+      "summary": "27/12 16:42:37 CET: lanzador de ensayo sobre copias de trabajo preparado; 12/12 pruebas sintéticas y 6/6 entregables verificados. Ejecución real pendiente, sin cambios en producción. ML aplazado."
+    },
+    {
+      "id": "batcueva-20261227-011b-custodia-preparada",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "011-B · custodia de candidatos preparada",
+      "status": "completed",
+      "summary": "27/12 16:32:52 CET: 8/8 cifrados históricos (37.801.861 B) verificados mediante SHA-256. Recepción independiente preparada, no ejecutada; 0 originales sanos acreditados."
+    },
+    {
+      "id": "batcueva-20261227-complemento-push-prep",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Traslado del complemento al laboratorio preparado",
+      "status": "completed",
+      "summary": "27/12 16:32 CET: procedimiento de transferencia del complemento cifrado preparado y validado sin conexión. Pendiente apertura controlada del canal y copia con verificación de destino."
+    },
     {
       "id": "batcueva-20261227-013a-imagenes-app",
       "date": "2026-12-27",
@@ -579,7 +603,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 14:07:32 CET: PostgreSQL, 2.787 originales, 8.530 archivos y dos imágenes de aplicación verificadas. Falta prueba real de Immich aislado; BACKUP_PARTIAL."
+      "summary": "27/12 16:42:37 CET: 12 pruebas sintéticas de arranque aislado superadas; SQL, medios e imágenes verificados. Pendiente ejecución real, BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
@@ -593,7 +617,7 @@
       "title": "011-B · rescate de ocho originales",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 13:31:20 CET: 8/8 candidatos cifrados e identidad comprobada; ninguno sano acreditado. Custodia externa y posibles originales alternativos pendientes."
+      "summary": "27/12 16:32:52 CET: 8/8 cifrados históricos hash verificado, ninguno sano acreditado. Recepción independiente preparada; faltan transferencia y búsqueda de originales alternativos."
     },
     {
       "id": "batcueva-20261226-servicios-casa",
