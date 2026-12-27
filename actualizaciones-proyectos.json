@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:59:34.500Z",
+  "updated_at": "2026-12-27T17:03:47.793Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-comp23-descifrado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Dos complementos descifrados y verificados",
+      "status": "completed",
+      "summary": "27/12 18:02:01 CET: 115 hashes internos de dos TAR de la generación del 23/12 comprobados. Publicación privada y generación separada del 20/12. Sin arranque ni modificación de producción."
+    },
     {
       "id": "batcueva-20261227-lote-casa-custodiado",
       "date": "2026-12-27",
