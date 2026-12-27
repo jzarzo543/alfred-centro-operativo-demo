@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:47:43.734Z",
+  "updated_at": "2026-12-27T16:49:10.967Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-filtro-causa",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Causa de parada del traslado identificada",
+      "status": "completed",
+      "summary": "27/12 17:48:01 CET: diagnóstico de solo lectura confirma regla preventiva de cierre de la transferencia anterior y línea base íntegra. Canal cerrado. Se prepara acceso temporal limitado y reversible, sin retirar protecciones."
+    },
     {
       "id": "batcueva-20261227-finanzas-cifrado-real",
       "date": "2026-12-27",
