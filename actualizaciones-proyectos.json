@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-26T22:31:22.104Z",
+  "updated_at": "2026-12-27T10:29:38.914Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-descifrado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · descifrado real e inventario verificados",
+      "status": "completed",
+      "summary": "11:27:45 CET: copia independiente descifrada y validada (13,7 GB, 15.445 entradas, 8.599 archivos, 24 candidatos de bases de datos); sin extracción ni restauración. El cifrado original se conserva. Próximo paso: importación aislada PostgreSQL. BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261226-pausa-local",
       "date": "2026-12-26",
@@ -491,7 +499,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "26/12 17:41:48 CET: recibido y verificado. Preparar descifrado local controlado y comprobar base, originales, álbumes, muestras foto/vídeo y ocho ausencias. BACKUP_PARTIAL hasta prueba real."
+      "summary": "27/12 11:27:45 CET: descifrado e inventario verificados; importación PostgreSQL y restauración efectivas pendientes. BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
