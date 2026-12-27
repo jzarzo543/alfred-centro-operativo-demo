@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T23:01:36.310Z",
+  "updated_at": "2026-12-27T23:31:05.698Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261228-accesos-agrupados",
+      "date": "2026-12-28",
+      "type": "milestone",
+      "title": "CASA · Accesos locales agrupados y comprobados",
+      "status": "completed",
+      "summary": "28/12 00:02 CET: preparados y verificados dos accesos cortos para la recepción del lote cifrado, ensayo PostgreSQL separado y apertura controlada, y diagnóstico de imágenes de origen. 14 comprobaciones sintéticas del menú y cancelación del diagnóstico correctas. A las 00:30, ningún traslado ni restauración nueva iniciado; pendiente intervención local autorizada. Producción sin sustitución; BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261227-abrir27",
       "date": "2026-12-27",
