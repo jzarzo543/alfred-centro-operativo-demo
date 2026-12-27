@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T10:29:38.914Z",
+  "updated_at": "2026-12-27T11:02:13.750Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-motor-aislado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · arranque y cierre del motor aislado comprobados",
+      "status": "blocked",
+      "summary": "11:29:55–11:30:02 CET: 21 capas verificadas y motor privado iniciado y detenido conservando la línea base. Comprobación por etiqueta fallida; segunda revisión preparada, resultado real pendiente. Sin contenedores restaurados ni cambios de producción. BACKUP_PARTIAL."
+    },
+    {
+      "id": "batcueva-20261227-lanzadores-locales",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "BATCUEVA · simplificados los pasos locales",
+      "status": "completed",
+      "summary": "11:32–11:36 CET: preparados y verificados lanzadores cortos de recepción independiente y diagnóstico/rescate. Pruebas de preparación, no ejecución real; custodia del complemento y ocho originales siguen pendientes."
+    },
     {
       "id": "batcueva-20261227-013a-descifrado",
       "date": "2026-12-27",
@@ -499,21 +515,21 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 11:27:45 CET: descifrado e inventario verificados; importación PostgreSQL y restauración efectivas pendientes. BACKUP_PARTIAL."
+      "summary": "27/12 12:01 CET: descifrado comprobado y primer arranque/cierre aislado realizados; identificación de imagen pendiente de prueba local. Preparación de restauración PostgreSQL; BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
       "title": "CASA · verificar custodia independiente del complemento",
       "status": "pending",
       "due_date": null,
-      "summary": "26/12 17:36 CET: recepción privada preparada. Falta autenticación local y traslado de los 153 MB, cotejo de hashes en destino."
+      "summary": "27/12 12:00 CET: recepción privada y lanzador corto preparados; autenticación, transferencia y verificación real de los 153 MB pendientes."
     },
     {
       "id": "batcueva-20261226-011b",
       "title": "011-B · rescate de ocho originales",
       "status": "pending",
       "due_date": null,
-      "summary": "24/12 00:23 CET: procedimiento preparado y probado con datos ficticios. Falta recuperación y validación física; conservar los originales."
+      "summary": "27/12 12:00 CET: procedimiento y lanzador corto preparados, pruebas de preparación verificadas; ocho originales aún sin recuperar."
     },
     {
       "id": "batcueva-20261226-servicios-casa",
