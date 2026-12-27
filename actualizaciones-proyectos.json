@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T21:01:53.400Z",
+  "updated_at": "2026-12-27T21:10:52.013Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-pg23",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-B PostgreSQL del 23/12 preparada",
+      "status": "completed",
+      "summary": "27/12 22:04:51 CET: volcado verificado, 2.795 coincidencias de catálogo y ocho ausencias; 12/12 pruebas sintéticas y 8/8 hashes. Motor, volumen y base de ensayo independientes previstos. Restauración real pendiente; sin sudo, motores abiertos ni cambio de producción."
+    },
     {
       "id": "batcueva-20261227-receptor-lote",
       "date": "2026-12-27",
