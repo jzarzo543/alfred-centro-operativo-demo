@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T11:48:49.297Z",
+  "updated_at": "2026-12-27T12:23:49.404Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-013a-postgres-verificado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "013-A · base de datos restaurada y verificada en aislamiento",
+      "status": "completed",
+      "summary": "13:22:48 CET: diagnóstico real OK sobre clon independiente; 2.795 assets, cero relaciones huérfanas o duplicadas, PostgreSQL 14.19 y extensiones acreditadas. Original de ensayo conservado y cierre aislado comprobado. Fallo anterior por formato de resultado. Medios y servicio completo aún pendientes; BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20261227-013a-sql-real",
       "date": "2026-12-27",
@@ -539,7 +547,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 12:47:49 CET: importación SQL real y parada aislada acreditadas; control posterior falló. Validar base de ensayo existente, sin repetir; BACKUP_PARTIAL."
+      "summary": "27/12 13:22:48 CET: base SQL verificada en clon, 2.795 registros; recuperación/verificación de medios y prueba real de Immich pendientes. BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
