@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:34:03.936Z",
+  "updated_at": "2026-12-27T16:37:23.320Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-lab-r2",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Ensayo R2 preparado tras parada preventiva",
+      "status": "completed",
+      "summary": "27/12 17:36:37 CET: versión R2 con pruebas 16/16 y 6/6 hashes correctos; diagnostica metadatos de raíces y exige protección efectiva de solo lectura. Ejecución pendiente."
+    },
+    {
+      "id": "batcueva-20261227-lab-r1-parada",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Ensayo R1 detenido antes de iniciar motor",
+      "status": "blocked",
+      "summary": "27/12 17:34:07 CET: guardia de raíz PostgreSQL detuvo la prueba antes de clonar; no se inició el motor ni se sustituyó producción. Evidencia conservada."
+    },
     {
       "id": "batcueva-20261227-solar-complemento-real",
       "date": "2026-12-27",
@@ -635,7 +651,7 @@
       "title": "013-A · restauración aislada real de Immich",
       "status": "pending",
       "due_date": null,
-      "summary": "27/12 16:42:37 CET: 12 pruebas sintéticas de arranque aislado superadas; SQL, medios e imágenes verificados. Pendiente ejecución real, BACKUP_PARTIAL."
+      "summary": "27/12 17:34 CET: R1 detenido por guardia de raíz antes del motor. R2 preparado 17:36, 16 pruebas sintéticas; pendiente ejecución local. BACKUP_PARTIAL."
     },
     {
       "id": "batcueva-20261226-complemento-custodia",
