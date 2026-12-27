@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T16:31:34.081Z",
+  "updated_at": "2026-12-27T16:34:03.936Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-solar-complemento-real",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Complemento Solar capturado y cifrado",
+      "status": "completed",
+      "summary": "27/12 17:31:00 CET: dos cifrados reales, 20.804 bytes, manifiestos verificados. Pendientes custodia independiente y restauración aislada."
+    },
+    {
+      "id": "batcueva-20261227-finanzas-origen-verificado",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Origen de la base financiera acreditado",
+      "status": "completed",
+      "summary": "27/12 17:32:17 CET: origen único comprobado por metadatos de servicio. No se consultaron los datos; pendiente respaldo coherente y cifrado."
+    },
     {
       "id": "batcueva-20261227-ocho-receptor-preparado",
       "date": "2026-12-27",
