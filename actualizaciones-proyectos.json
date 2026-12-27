@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-27T17:31:43.592Z",
+  "updated_at": "2026-12-27T17:49:42.298Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20261227-contraste23",
+      "date": "2026-12-27",
+      "type": "milestone",
+      "title": "Immich: catálogos del 20 y 23 de diciembre coinciden",
+      "status": "completed",
+      "summary": "27/12 18:32:21 CET: 2.795 coincidencias exactas de identidad, ruta y checksum catalogado; cero altas, bajas o cambios. 2.787 originales presentes, ocho ausencias idénticas y ninguna nueva. Los derivados carecen de inventario comparable del 23/12. BACKUP_PARTIAL; no se acredita identidad binaria actual ni restauración completa."
+    },
     {
       "id": "batcueva-20261227-staging23",
       "date": "2026-12-27",
