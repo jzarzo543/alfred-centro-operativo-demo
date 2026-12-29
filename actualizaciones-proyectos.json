@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T07:58:37.451Z",
+  "updated_at": "2026-12-29T08:01:07.234Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261229-planificador-offline",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Planificador autónomo en laboratorio",
+      "status": "completed",
+      "summary": "29/12 09:00:21 CET: 17/17 pruebas aprobadas; cinco escenarios simulados con evidencia, memoria y propuestas controladas: revisión humana ante respaldo parcial/migración/contradicción, acción peligrosa rechazada. A las 09:00:39 CET, 10/10 hashes verificados, prototipos anteriores intactos. Total 53 ejecuciones de prueba aprobadas (incluye 13 recreadas). Sin inferencia real ni producción; integración y arranque desatendido pendientes."
+    },
     {
       "id": "alfred-20261229-endurecido-23pruebas",
       "date": "2026-12-29",
@@ -820,7 +828,7 @@
       "title": "Alfred · coordinador local autónomo sin voz",
       "status": "pending",
       "due_date": null,
-      "summary": "29/12: adelantado durante pausa BATCUEVA. Supervisor ligero, memoria persistente, razonamiento local y control explícito de acciones. Desarrollo y pruebas aislados; arranque desatendido y producción pendientes de validación."
+      "summary": "29/12 09:00 CET: memoria, cola, supervisor, recuperación de proceso y planificador offline verificados en tres prototipos aislados. Pendiente razonador real, identidad/permisos, arranque sin sesión y validación productiva."
     },
     {
       "id": "batcueva-20261226-013a-restaurar",
