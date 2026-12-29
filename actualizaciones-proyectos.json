@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T08:18:54.333Z",
+  "updated_at": "2026-12-29T09:13:47.357Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261229-puente-informes",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Puente informativo offline y diagnóstico de memoria",
+      "status": "completed",
+      "summary": "29/12 10:11:15 CET: memoria medida, sin margen suficiente acreditado para inferencia. 10:12:41 CET: 13/13 pruebas de informes ficticios con evidencia fechada, rechazo entradas inválidas y desconexión clasificada como desconocida, no caída. 10:12:55 CET: 13/13 hashes coincidentes y cuatro laboratorios previos conservados. Sin conexión real de equipos, ni cierre de aplicaciones, ni cambios productivos."
+    },
+    {
+      "id": "casa-20261229-remoto-iphone",
+      "date": "2026-12-29",
+      "type": "decision",
+      "title": "CASA · Acceso remoto privado desde iPhone",
+      "status": "planned",
+      "summary": "29/12 10:13 CET: investigadas alternativas gratuitas de escritorio remoto; piloto propuesto con RustDesk sobre Tailscale, sin depender de un servidor de RustDesk ni abrir puertos públicos. Componentes nativos de escritorio remoto existentes revisados en lectura. Sin instalaciones ni activaciones. Pendiente autorización, verificación de sesión y prueba privada."
+    },
     {
       "id": "alfred-20261229-qwen-preflight-bloqueo",
       "date": "2026-12-29",
