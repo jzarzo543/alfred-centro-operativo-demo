@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T09:13:47.357Z",
+  "updated_at": "2026-12-29T09:29:30.495Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "casa-20261229-tailscale-dell-preparado",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Instalador de Tailscale para Dell verificado",
+      "status": "planned",
+      "summary": "29/12 10:21:42 CET: instalación autorizada. 10:25:20 CET: preparado repositorio oficial firmado y lanzador con controles de integridad, simulación previa y cinco escenarios ficticios correctos; 10:29 CET: manifiestos verificados. No se instaló ni vinculó el equipo: autorización administrativa local y validación de transacción real pendientes. Red privada y BATCUEVA sin cambios."
+    },
     {
       "id": "alfred-20261229-puente-informes",
       "date": "2026-12-29",
