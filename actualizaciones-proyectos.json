@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T08:01:07.234Z",
+  "updated_at": "2026-12-29T08:18:54.333Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261229-qwen-preflight-bloqueo",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Prueba real de razonamiento detenida por recursos",
+      "status": "blocked",
+      "summary": "29/12 09:16:58 CET: autorización para una prueba única con datos ficticios. 09:17:41 CET: guardia de memoria rechazó ejecución, 4.375 MiB disponibles frente a reserva mínima estimada 4.813 MiB. 09:18:29 CET: 4/4 hashes de evidencia correctos, tres laboratorios anteriores intactos. No se consultó el modelo, no hubo inferencia, no se cambió configuración ni se reintentó."
+    },
     {
       "id": "alfred-20261229-planificador-offline",
       "date": "2026-12-29",
