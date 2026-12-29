@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T07:56:05.118Z",
+  "updated_at": "2026-12-29T07:58:37.451Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261229-endurecido-23pruebas",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Núcleo reforzado y recuperación de proceso",
+      "status": "completed",
+      "summary": "29/12 08:57:35 CET: 23/23 pruebas aprobadas en laboratorio, con interrupción real de proceso antes y después de confirmar una transacción, recuperación íntegra, rutas restringidas y bases separadas por ámbito. 08:57:56 CET: 10/10 hashes verificados y archivos de primera fase intactos. Lecturas futuras simuladas; identidad, permisos y seguridad de producción aún pendientes."
+    },
     {
       "id": "alfred-20261229-mvp-13pruebas",
       "date": "2026-12-29",
