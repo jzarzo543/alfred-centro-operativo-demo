@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T07:53:14.678Z",
+  "updated_at": "2026-12-29T07:56:05.118Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "alfred-20261229-mvp-13pruebas",
+      "date": "2026-12-29",
+      "type": "milestone",
+      "title": "CASA · Primer núcleo autónomo de Alfred probado",
+      "status": "completed",
+      "summary": "29/12 08:54:23 CET: 13/13 pruebas sintéticas aprobadas en laboratorio, memoria y cola persistentes con supervisor de eventos y propuestas no ejecutadas; 08:55:24 CET: 5/5 hashes verificados. Aislamiento aún lógico, no validación para producción. Se preparará seguridad reforzada y recuperación ante interrupción, sin tocar servicios reales."
+    },
     {
       "id": "alfred-20261229-autonomia-anticipada",
       "date": "2026-12-29",
