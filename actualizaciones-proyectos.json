@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2027-01-02T11:50:59.008Z",
+  "updated_at": "2027-01-02T11:55:57.300Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "casa-20270102-tailscale-dell-instalado",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Tailscale instalado sin activación",
+      "status": "completed",
+      "summary": "02/01 12:55:22 CET: versión 1.106.6, unidad inactiva y arranque condicionado; sin interfaz VPN y dirección BATCUEVA conservada. AppArmor y UFW activos, sin recepción ni motor de pruebas. Vinculación y acceso remoto pendientes; registro administrativo y reglas completas requieren verificación privilegiada."
+    },
+    {
+      "id": "batcueva-20270102-solar-finanzas-contraste",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Contenido de Solar y Finanzas contrastado",
+      "status": "completed",
+      "summary": "02/01 12:52:09 CET: tres payloads contrastados con metadatos, tamaños y SHA-256; dos scripts Solar válidos sin ejecución; SQLite Finanzas quick_check correcto, esquema contrastado y cero referencias huérfanas. Copias privadas preparadas; aplicaciones aún no restauradas, BACKUP_PARTIAL."
+    },
     {
       "id": "batcueva-20270102-solar-finanzas-descifrado",
       "date": "2027-01-02",
