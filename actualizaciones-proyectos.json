@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2026-12-29T09:29:30.495Z",
+  "updated_at": "2027-01-02T11:47:38.697Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20270102-lote27-dell",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Lote complementario verificado en Dell",
+      "status": "completed",
+      "summary": "02/01 12:46:47 CET: 36 archivos (37.965.279 bytes) de tres expedientes CASA separados, nueve referencias de integridad verificadas, copia independiente publicada y canal temporal cerrado. Conservados originales. Restauraciones específicas pendientes; BACKUP_PARTIAL."
+    },
+    {
+      "id": "batcueva-20270102-proteccion-dell",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Reanudación segura tras reinicio",
+      "status": "completed",
+      "summary": "02/01 12:36:20 CET: recepción detenida por guardia de seguridad, cero archivos transferidos. Diagnóstico 12:39:15 CET acreditó pérdida de configuración temporal tras reinicio. Reparación autorizada localmente verificada 12:43:06 CET: protección específica y línea base restauradas, sin habilitar acceso general ni modificar otras protecciones."
+    },
     {
       "id": "casa-20261229-tailscale-dell-preparado",
       "date": "2026-12-29",
