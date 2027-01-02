@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2027-01-02T11:47:38.697Z",
+  "updated_at": "2027-01-02T11:50:59.008Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20270102-solar-finanzas-descifrado",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Tres respaldos complementarios descifrados",
+      "status": "completed",
+      "summary": "02/01 12:49:19 CET: descifrado autorizado de dos respaldos de Solar y uno de Finanzas; estructura TAR validada, sin extracción ni arranque. Contraste de metadatos internos y restauración aislada pendientes. Los ocho candidatos históricos siguen cifrados."
+    },
+    {
+      "id": "batcueva-20270102-pg23-restaurado",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · 013-B PostgreSQL del 23/12 restaurado en aislamiento",
+      "status": "completed",
+      "summary": "02/01 12:47:50 CET: restauración transaccional en entorno aislado, 2.795 coincidencias de catálogo, cero duplicados y huérfanos, cierre y línea base verificados. Ocho originales ausentes; BACKUP_PARTIAL. Producción sin sustituir."
+    },
     {
       "id": "batcueva-20270102-lote27-dell",
       "date": "2027-01-02",
