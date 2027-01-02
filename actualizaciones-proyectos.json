@@ -1,11 +1,35 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2027-01-02T11:55:57.300Z",
+  "updated_at": "2027-01-02T12:07:04.101Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20270102-ha-oci-adquirida",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Imagen exacta Home Assistant adquirida en Dell",
+      "status": "completed",
+      "summary": "02/01 13:05:47 CET: las 22 capas y sus identificadores descomprimidos coinciden en orden con la imagen existente. Archivo OCI de 659.404.800 bytes publicado y verificado, sin exportar imagen desde VOSS. No se importó ni arrancó el servicio."
+    },
+    {
+      "id": "batcueva-20270102-finanzas-runtime",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Entorno de Finanzas acreditado",
+      "status": "completed",
+      "summary": "02/01 13:03:13 CET: metadatos de proceso y origen confirmados. Servicio nativo Python 3.12.3, sin acceso al contenido de la base ni ejecución de aplicaciones nuevas. Ensayo de restauración pendiente."
+    },
+    {
+      "id": "batcueva-20270102-imagenes-exactas",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Metadatos de imágenes actuales verificados",
+      "status": "completed",
+      "summary": "02/01 12:57:16 CET: dos imágenes Linux amd64 identificadas y dimensionadas; 12:58:46 CET: registro oficial de Home Assistant contrastado, 22/22 identificadores de capa coincidentes. Imagen local Solar requiere exportación protegida; ninguna exportación realizada en VOSS."
+    },
     {
       "id": "casa-20270102-tailscale-dell-instalado",
       "date": "2027-01-02",
