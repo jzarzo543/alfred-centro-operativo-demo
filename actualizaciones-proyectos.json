@@ -1,11 +1,19 @@
 {
   "schema_version": 1,
   "source": "github-project-updates",
-  "updated_at": "2027-01-02T12:31:24.657Z",
+  "updated_at": "2027-01-02T12:31:35.359Z",
   "scope": "CASA",
   "project_key": "alfred",
   "display_name": "Alfred — Centro Operativo",
   "events": [
+    {
+      "id": "batcueva-20270102-solar-exportador-preparado",
+      "date": "2027-01-02",
+      "type": "milestone",
+      "title": "CASA · Exportación cifrada Solar preparada",
+      "status": "planned",
+      "summary": "02/01 13:21:22 CET: exportador exclusivo de la imagen Solar preparado; 10 pruebas sintéticas aprobadas, flujo cifrado acotado y controles de interrupción, espacio y publicación sin sobrescritura. Verificado a las 13:31 CET. Exportación real, transferencia y ensayo de restauración pendientes; Home Assistant excluido de la exportación."
+    },
     {
       "id": "batcueva-20270102-ensayos-casa-preparados",
       "date": "2027-01-02",
